@@ -4,7 +4,7 @@
 
 按 GitHub Stars 排序，标注证据层级（L0–L7 → M1–M5）与许可证。
 数据于 <!-- BEGIN:STAMP -->
-2026-11-23
+2026-11-30
 <!-- END:STAMP --> 由 GitHub API 自动读取，每周刷新。
 
 ![positioning](docs/positioning.png)
@@ -26,20 +26,20 @@
 <!-- BEGIN:VIDEO_TABLE -->
 | 项目 | Stars | 许可证 | L | M |
 |---|---:|---|---|---|
-| VBench | **1,851** | Apache-2.0 | L0–L3 | M1–M2 |
-| GenEval | **489** | MIT | L1–L2 | M1 |
+| VBench | **1,863** | Apache-2.0 | L0–L3 | M1–M2 |
+| GenEval | **490** | MIT | L1–L2 | M1 |
 | Physics-IQ | **394** | NOASSERTION | L3 | M2 |
-| WorldScore | **323** | MIT | L1–L2 | M1 |
-| VideoScore | **287** | MIT | L1–L2 | M1 |
+| WorldScore | **322** | MIT | L1–L2 | M1 |
+| VideoScore | **314** | MIT | L1–L2 | M1 |
 | WorldArena | **274** | 无 LICENSE | L2–L3 | M2–M3 |
 | VideoPhy | **216** | MIT | L2–L3 | M2 |
 | EvalCrafter | **197** | 无 LICENSE | L1–L2 | M1 |
 | iVideoGPT | **189** | MIT | L1–L2 | M1 |
 | PhyGenBench | **170** | 无 LICENSE | L3 | M2 |
 | EWMBench | **133** | 无 LICENSE | L2–L3 | M2 |
-| T2V-CompBench | **125** | 无 LICENSE | L2 | M2 |
+| T2V-CompBench | **126** | 无 LICENSE | L2 | M2 |
 | PhysBench | **94** | Apache-2.0 | L2–L3 | M2 |
-| WorldModelBench | **53** | 无 LICENSE | L1–L3 | M1–M2 |
+| WorldModelBench | **52** | 无 LICENSE | L1–L3 | M1–M2 |
 | Morpheus | 未核实 | 未知 | L3 | M2 |
 <!-- END:VIDEO_TABLE -->
 
@@ -52,10 +52,10 @@
 <!-- BEGIN:POLICY_TABLE -->
 | 项目 | Stars | 许可证 | L | M |
 |---|---:|---|---|---|
-| LIBERO | **2,567** | MIT | L5 | M3 |
-| SimplerEnv | **1,189** | MIT | L5–L6 | M3–M4 |
+| LIBERO | **2,588** | MIT | L5 | M3 |
+| SimplerEnv | **1,190** | MIT | L5–L6 | M3–M4 |
 | VLABench | **482** | MIT | L4–L5 | M3 |
-| EmbodiedBench | **362** | 无 LICENSE | L4–L5 | M3 |
+| EmbodiedBench | **364** | 无 LICENSE | L4–L5 | M3 |
 | RoboArena | 未核实 | 未知 | L6 | M4 |
 <!-- END:POLICY_TABLE -->
 
@@ -68,10 +68,10 @@
 <!-- BEGIN:SIM_TABLE -->
 | 项目 | Stars | 许可证 | 最近推送 |
 |---|---:|---|---|
-| ManiSkill | **3,540** | Apache-2.0 | 2026-08-04 |
-| RoboCasa | **1,883** | NOASSERTION | 2026-11-18 |
-| RLBench | **1,839** | NOASSERTION | 2025-01-25 |
-| BEHAVIOR-1K | **1,806** | MIT | 2026-11-21 |
+| ManiSkill | **3,559** | Apache-2.0 | 2026-08-04 |
+| RoboCasa | **1,899** | NOASSERTION | 2026-11-28 |
+| RLBench | **1,838** | NOASSERTION | 2025-01-25 |
+| BEHAVIOR-1K | **1,814** | MIT | 2026-11-30 |
 <!-- END:SIM_TABLE -->
 
 平台本身不产出证据层级；层级取决于拿它做什么验证。
